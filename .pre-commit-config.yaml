@@ -44,14 +44,14 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 06a39750ec31860bb44f2acf67182c40016cd1e7  # frozen: v1.32.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
 
   # Go hooks run only when Go files change; config-verify when .golangci.yml changes.
   # The first run builds golangci-lint, which needs Go 1.26 or newer.
   - repo: https://github.com/golangci/golangci-lint
-    rev: 25c5369a93aacb8cccea0d46e1569ca4a194564d  # frozen: v2.15.0
+    rev: 4142a21e995c290ebc506d2009f7d12be660f01d  # frozen: v2.16.0
     hooks:
       - id: golangci-lint-config-verify
       - id: golangci-lint-full
